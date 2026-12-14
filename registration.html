@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration | College Events</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="enhancements.css">
+    <script src="enhancements.js" defer></script>
+    <script src="registration.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>College Event Registration</h1>
+        <p>Register for your favourite college event.</p>
+        <nav>
+            <a href="events.html">All Events</a> |
+            <a href="index.html">Home</a> |
+            <a href="statistics.html">Statistics</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Register for an Event</h2>
+
+            <p id="selected-event-message"></p>
+
+            <form id="registration-form">
+                <label for="student-name">Full Name</label>
+                <input type="text" id="student-name" required>
+
+                <label for="student-email">Email Address</label>
+                <input type="email" id="student-email" required>
+
+                <label for="student-id">Student ID</label>
+                <input type="text" id="student-id" required>
+
+                <label for="event-select">Choose an Event</label>
+                <select id="event-select" required>
+                    <option value="">Select an event</option>
+                </select>
+
+                <button type="submit">Register Now</button>
+                <p id="form-message"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+    
+    </footer>
+
+</body>
+</html>

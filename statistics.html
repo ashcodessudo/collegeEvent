@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Statistics | College Events</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="enhancements.css">
+    <script src="enhancements.js" defer></script>
+    <script src="statistics.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Registration Statistics</h1>
+        <p>Explore event participation and student registrations.</p>
+
+        <nav>
+            <a href="events.html">Events</a> |
+            <a href="registration.html">Register</a> |
+            <a href="login.html">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Overview</h2>
+            <p>Total Events: <span id="total-events">0</span></p>
+            <p>Total Registrations:
+                <span id="total-registrations">0</span>
+            </p>
+        </section>
+
+        <section>
+            <h2>Registrations Per Event</h2>
+            <div id="event-statistics"></div>
+        </section>
+
+        <section>
+            <h2>Student Registrations</h2>
+
+            <input
+                type="text"
+                id="registration-search"
+                placeholder="Search by student name or event"
+            >
+
+            <div id="registration-list"></div>
+        </section>
+    </main>
+
+    <footer>
+
+    </footer>
+
+</body>
+</html>

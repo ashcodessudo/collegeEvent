@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Login | College Events</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="enhancements.css">
+    <script src="enhancements.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>College Event Registration</h1>
+        <p>Discover events. Register. Participate.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Student Login</h2>
+            <p>Login to explore college events and register.</p>
+
+            <form id="login-form">
+                <label for="student-name">Student Name</label>
+                <input
+                    type="text"
+                    id="student-name"
+                    required
+                >
+
+                <label for="student-id">Student ID</label>
+                <input
+                    type="text"
+                    id="student-id"
+                    required
+                >
+
+                <button type="submit">Login</button>
+                <p id="login-message"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+    
+    </footer>
+
+    <script>
+        document.getElementById("login-form").addEventListener(
+            "submit",
+            function(event) {
+                event.preventDefault();
+
+                const studentName =
+                    document.getElementById("student-name").value.trim();
+
+                const studentId =
+                    document.getElementById("student-id").value.trim();
+
+                if (!studentName || !studentId) {
+                    document.getElementById("login-message").textContent =
+                        "Please enter your name and student ID.";
+                    return;
+                }
+
+                sessionStorage.setItem("studentName", studentName);
+                sessionStorage.setItem("studentId", studentId);
+
+                window.location.href = "events.html";
+            }
+        );
+    </script>
+
+</body>
+</html>
